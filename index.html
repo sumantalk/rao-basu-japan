@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Japan — In Spite of the Rain | June 15–30, 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
+
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Inter',sans-serif;color:#e8e8e8;background:#0a0c14;line-height:1.7}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+
+/* ── Hero ── */
+.hero{position:relative;height:100vh;min-height:700px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hero-bg{position:absolute;inset:0}
+.hero-bg img{filter:brightness(0.35)}
+.hero-content{position:relative;z-index:2;text-align:center;padding:0 20px}
+.hero-label{font-size:11px;letter-spacing:5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:30px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(50px,8vw,100px);font-weight:700;line-height:1.1;color:#fff}
+.hero h1 em{font-style:italic;color:#e8b4b8}
+.hero .sub{font-family:'Playfair Display',serif;font-size:clamp(18px,2.5vw,28px);color:rgba(255,255,255,0.5);margin-top:16px;font-weight:300}
+.hero .route{margin-top:40px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.hero .route span{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);padding:8px 20px;border-radius:30px;font-size:13px;color:rgba(255,255,255,0.5);letter-spacing:1px}
+.scroll-hint{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,0.25);font-size:12px;letter-spacing:3px;text-transform:uppercase;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:0.25}50%{opacity:0.6}}
+
+/* ── Chapter headers ── */
+.chapter{padding:100px 0 40px;text-align:center;position:relative}
+.chapter::before{content:'';position:absolute;top:0;left:50%;width:1px;height:60px;background:linear-gradient(transparent,rgba(196,77,86,0.4))}
+.chapter-num{font-size:11px;letter-spacing:5px;text-transform:uppercase;color:rgba(255,255,255,0.25)}
+.chapter h2{font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,56px);color:#fff;margin:8px 0}
+.chapter .dates{font-size:14px;color:rgba(255,255,255,0.35);letter-spacing:1px}
+
+/* ── Day sections ── */
+.day{max-width:1200px;margin:0 auto;padding:60px 24px}
+.day-header{display:flex;align-items:baseline;gap:16px;margin-bottom:24px;flex-wrap:wrap}
+.day-badge{background:rgba(196,77,86,0.15);color:#c44d56;padding:4px 14px;border-radius:4px;font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;white-space:nowrap}
+.day-badge.gold{background:rgba(218,185,130,0.15);color:#dab982}
+.day-badge.teal{background:rgba(80,180,170,0.15);color:#50b4aa}
+.day-badge.purple{background:rgba(160,140,200,0.15);color:#a08cc8}
+.day-badge.sky{background:rgba(100,170,220,0.15);color:#64aadc}
+.day-badge.green{background:rgba(100,180,100,0.15);color:#64b464}
+.day-badge.orange{background:rgba(220,140,60,0.15);color:#dc8c3c}
+.day-location{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,42px);color:#fff;font-weight:700}
+.day-tagline{font-family:'Playfair Display',serif;font-size:16px;color:rgba(255,255,255,0.4);font-style:italic;margin-bottom:30px}
+
+/* ── Image grids ── */
+.img-row{display:grid;gap:6px;margin-bottom:30px}
+.img-row.hero-2{grid-template-columns:2fr 1fr;min-height:400px}
+.img-row.hero-2r{grid-template-columns:1fr 2fr;min-height:400px}
+.img-row.trio{grid-template-columns:1fr 1fr 1fr;min-height:280px}
+.img-row.duo{grid-template-columns:1fr 1fr;min-height:320px}
+.img-row.full{grid-template-columns:1fr;min-height:400px;max-height:500px}
+.img-row.stack{display:grid;grid-template-rows:1fr 1fr;gap:6px}
+.img-cell{position:relative;overflow:hidden;border-radius:6px;min-height:200px}
+.img-cell img{transition:transform 0.5s ease}
+.img-cell:hover img{transform:scale(1.03)}
+.img-cell .cap{position:absolute;bottom:0;left:0;right:0;padding:30px 16px 12px;background:linear-gradient(transparent,rgba(0,0,0,0.7));color:#fff}
+.img-cell .cap h4{font-family:'Playfair Display',serif;font-size:15px;font-weight:400}
+.img-cell .cap p{font-size:11px;color:rgba(255,255,255,0.6)}
+
+/* ── Activity cards ── */
+.activities{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-bottom:20px}
+.act-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:10px;padding:24px;transition:border-color 0.3s}
+.act-card:hover{border-color:rgba(255,255,255,0.15)}
+.act-who{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#c44d56;margin-bottom:10px;font-weight:600}
+.act-who.gold{color:#dab982}.act-who.teal{color:#50b4aa}.act-who.purple{color:#a08cc8}
+.act-who.sky{color:#64aadc}.act-who.green{color:#64b464}.act-who.orange{color:#dc8c3c}
+.act-card h4{font-family:'Playfair Display',serif;font-size:18px;color:#fff;margin-bottom:8px}
+.act-card p{font-size:13px;color:rgba(255,255,255,0.45);font-weight:300;line-height:1.8}
+.act-card .highlight{color:rgba(255,255,255,0.7);font-weight:400}
+
+/* ── Vibe text ── */
+.vibe{text-align:right;font-family:'Playfair Display',serif;font-style:italic;font-size:14px;color:rgba(255,255,255,0.2);margin-bottom:10px;padding-right:8px}
+
+/* ── Dividers ── */
+.day-divider{max-width:1200px;margin:0 auto;padding:0 24px}
+.day-divider hr{border:none;border-top:1px solid rgba(255,255,255,0.06);margin:0}
+
+/* ── Weather strip ── */
+.weather{display:flex;justify-content:center;gap:50px;padding:40px 20px;flex-wrap:wrap}
+.weather-item{text-align:center}
+.weather-item .temp{font-family:'Playfair Display',serif;font-size:32px;font-weight:700}
+.weather-item .temp.red{color:#c44d56}.weather-item .temp.teal{color:#50b4aa}
+.weather-item .label{font-size:11px;color:rgba(255,255,255,0.3);letter-spacing:2px;text-transform:uppercase;margin-top:4px}
+
+/* ── Tsuyu section ── */
+.tsuyu{max-width:900px;margin:0 auto;padding:80px 24px;text-align:center}
+.tsuyu h3{font-family:'Playfair Display',serif;font-size:32px;color:#fff;margin-bottom:16px}
+.tsuyu p{font-size:16px;color:rgba(255,255,255,0.45);font-weight:300;max-width:700px;margin:0 auto 16px}
+.tsuyu .callout{background:rgba(196,77,86,0.08);border:1px solid rgba(196,77,86,0.2);border-radius:10px;padding:24px;margin:30px auto;max-width:700px;text-align:left}
+.tsuyu .callout h4{color:#c44d56;font-size:14px;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.tsuyu .callout p{color:rgba(255,255,255,0.55);font-size:14px;margin-bottom:0}
+
+/* ── Transition banners ── */
+.transition{position:relative;height:60vh;min-height:400px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center}
+.transition img{position:absolute;inset:0;filter:brightness(0.3)}
+.transition .content{position:relative;z-index:2;padding:20px}
+.transition h3{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,48px);color:#fff;margin-bottom:8px}
+.transition p{font-size:16px;color:rgba(255,255,255,0.5);font-weight:300;max-width:500px;margin:0 auto}
+
+/* ── Closing ── */
+.closing{text-align:center;padding:120px 24px;background:linear-gradient(180deg,#0a0c14 0%,#1a0f1f 100%)}
+.closing h2{font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,52px);color:#fff;margin-bottom:8px}
+.closing h2 em{color:#e8b4b8;font-style:italic}
+.closing .points{font-size:16px;color:rgba(255,255,255,0.4);max-width:600px;margin:30px auto;font-weight:300;line-height:2}
+.closing .cta{font-family:'Playfair Display',serif;font-size:28px;color:#dab982;margin-top:30px}
+.closing .meta{margin-top:50px;font-size:12px;color:rgba(255,255,255,0.15);letter-spacing:2px}
+
+/* ── Route Map ── */
+.route-overview{max-width:1200px;margin:0 auto;padding:80px 24px 40px}
+.route-overview h3{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,40px);color:#fff;text-align:center;margin-bottom:8px}
+.route-overview .route-sub{text-align:center;font-size:14px;color:rgba(255,255,255,0.35);margin-bottom:50px;letter-spacing:1px}
+.route-map-wrap{position:relative;display:flex;gap:40px;align-items:flex-start;justify-content:center;flex-wrap:wrap}
+.route-map-svg{flex:0 0 480px;max-width:100%}
+.route-stops{flex:1;min-width:280px;max-width:420px;display:flex;flex-direction:column;gap:0}
+.route-stop{display:flex;gap:20px;align-items:flex-start;position:relative;padding:20px 0}
+.route-stop::before{content:'';position:absolute;left:19px;top:48px;bottom:0;width:1px;background:rgba(255,255,255,0.08)}
+.route-stop:last-child::before{display:none}
+.route-dot{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:600;color:#fff;flex-shrink:0;position:relative;z-index:1}
+.route-dot.red{background:rgba(196,77,86,0.25);border:2px solid #c44d56}
+.route-dot.gold{background:rgba(218,185,130,0.25);border:2px solid #dab982}
+.route-dot.purple{background:rgba(160,140,200,0.25);border:2px solid #a08cc8}
+.route-dot.teal{background:rgba(80,180,170,0.25);border:2px solid #50b4aa}
+.route-info h4{font-family:'Playfair Display',serif;font-size:20px;color:#fff;margin-bottom:2px}
+.route-info .nights{font-size:12px;color:rgba(255,255,255,0.35);letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+.route-info p{font-size:13px;color:rgba(255,255,255,0.4);font-weight:300;line-height:1.7}
+.route-transport{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:rgba(255,255,255,0.25);margin-top:8px;padding:4px 10px;border:1px solid rgba(255,255,255,0.06);border-radius:20px;letter-spacing:1px;text-transform:uppercase}
+
+/* ── Tsuyu visual ── */
+.tsuyu-visual{max-width:1200px;margin:0 auto;padding:0 24px 40px}
+.tsuyu-imgs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-bottom:40px;min-height:300px}
+.tsuyu-imgs .img-cell{border-radius:8px}
+.rain-compare{display:grid;grid-template-columns:1fr 1fr;gap:0;max-width:900px;margin:0 auto;border-radius:14px;overflow:hidden;min-height:220px}
+.rain-side{position:relative;padding:40px 30px;display:flex;flex-direction:column;justify-content:center}
+.rain-side.rainy{background:linear-gradient(135deg,#1a1e3a 0%,#2a1f3d 100%)}
+.rain-side.sunny{background:linear-gradient(135deg,#1a3a2e 0%,#1a3d3d 100%)}
+.rain-side h4{font-family:'Playfair Display',serif;font-size:22px;color:#fff;margin-bottom:4px}
+.rain-side .region{font-size:11px;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+.rain-side.rainy .region{color:#c44d56}
+.rain-side.sunny .region{color:#50b4aa}
+.rain-side p{font-size:13px;color:rgba(255,255,255,0.45);font-weight:300;line-height:1.8}
+.rain-drops{position:absolute;top:10px;right:20px;font-size:28px;opacity:0.3}
+.sun-icon{position:absolute;top:10px;right:20px;font-size:28px;opacity:0.3}
+.rain-bar{height:6px;border-radius:3px;margin-top:14px}
+.rain-bar.high{background:linear-gradient(90deg,#c44d56 65%,rgba(255,255,255,0.06) 65%)}
+.rain-bar.low{background:linear-gradient(90deg,#50b4aa 15%,rgba(255,255,255,0.06) 15%)}
+.rain-bar-label{font-size:10px;color:rgba(255,255,255,0.25);margin-top:4px;letter-spacing:1px}
+
+/* ── Hotels section ── */
+.hotels{max-width:1200px;margin:0 auto;padding:80px 24px 40px}
+.hotels h3{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,40px);color:#fff;text-align:center;margin-bottom:8px}
+.hotels .hotels-sub{text-align:center;font-size:14px;color:rgba(255,255,255,0.35);margin-bottom:50px;letter-spacing:1px}
+.hotel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:20px}
+.hotel-card{border-radius:12px;overflow:hidden;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);transition:border-color 0.3s}
+.hotel-card:hover{border-color:rgba(255,255,255,0.15)}
+.hotel-card .hotel-img{height:240px;overflow:hidden}
+.hotel-card .hotel-img img{transition:transform 0.5s ease}
+.hotel-card:hover .hotel-img img{transform:scale(1.04)}
+.hotel-card .hotel-info{padding:24px}
+.hotel-card .hotel-tag{font-size:10px;letter-spacing:2px;text-transform:uppercase;font-weight:600;margin-bottom:8px}
+.hotel-card .hotel-tag.traditional{color:#dab982}
+.hotel-card .hotel-tag.modern{color:#64aadc}
+.hotel-card .hotel-tag.ryokan{color:#c44d56}
+.hotel-card h4{font-family:'Playfair Display',serif;font-size:20px;color:#fff;margin-bottom:4px}
+.hotel-card .hotel-loc{font-size:12px;color:rgba(255,255,255,0.3);margin-bottom:10px}
+.hotel-card p{font-size:13px;color:rgba(255,255,255,0.4);font-weight:300;line-height:1.8}
+.hotel-card .hotel-highlights{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.hotel-card .hotel-highlights span{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.08);padding:4px 12px;border-radius:20px;font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:0.5px}
+
+/* ── Responsive ── */
+@media(max-width:768px){
+  .img-row.hero-2,.img-row.hero-2r,.img-row.trio{grid-template-columns:1fr}
+  .img-row.duo{grid-template-columns:1fr}
+  .weather{gap:24px}
+  .activities{grid-template-columns:1fr}
+  .route-map-wrap{flex-direction:column;align-items:center}
+  .route-map-svg{flex:0 0 auto;max-width:360px}
+  .tsuyu-imgs{grid-template-columns:1fr}
+  .rain-compare{grid-template-columns:1fr}
+  .hotel-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════ HERO ═══════════ -->
+<section class="hero">
+  <div class="hero-bg"><img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1920&q=80" alt="Tokyo night"></div>
+  <div class="hero-content">
+    <div class="hero-label">June 15 – 30, 2026 · 6 Travellers · 15 Nights</div>
+    <h1>Japan<br><em>In Spite of the Rain</em></h1>
+    <div class="sub">A journey through rainy-season Japan — quieter, greener, and more magical than you'd expect</div>
+    <div class="route">
+      <span>Tokyo · 4 nights</span>
+      <span>Hakone · 2 nights</span>
+      <span>Kyoto · 5 nights</span>
+      <span>Hokkaido · 4 nights</span>
+    </div>
+  </div>
+  <div class="scroll-hint">Scroll to explore ↓</div>
+</section>
+
+<!-- ═══════════ ROUTE OVERVIEW WITH MAP ═══════════ -->
+<section class="route-overview">
+  <h3>The Route</h3>
+  <div class="route-sub">South to North — chasing the rain, then escaping it</div>
+
+  <div class="route-map-wrap">
+    <!-- SVG Map of Japan with route -->
+    <svg class="route-map-svg" viewBox="0 0 480 620" xmlns="http://www.w3.org/2000/svg">
+      <!-- Japan outline (simplified) -->
+      <defs>
+        <linearGradient id="landGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="rgba(255,255,255,0.06)"/>
+          <stop offset="100%" stop-color="rgba(255,255,255,0.02)"/>
+        </linearGradient>
+        <linearGradient id="routeLine" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#c44d56"/>
+          <stop offset="60%" stop-color="#dab982"/>
+          <stop offset="100%" stop-color="#50b4aa"/>
+        </linearGradient>
+        <filter id="glow">
+          <feGaussianBlur stdDeviation="4" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <filter id="softGlow">
+          <feGaussianBlur stdDeviation="8" result="blur"/>
+          <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+      </defs>
+
+      <!-- Hokkaido (north island) -->
+      <path d="M280,80 C310,60 360,55 380,70 C400,85 395,110 380,130 C365,150 340,155 310,150 C290,147 270,135 265,115 C260,100 265,88 280,80Z" fill="url(#landGrad)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+
+      <!-- Honshu (main island) -->
+      <path d="M180,180 C200,170 240,165 280,175 C320,185 350,195 370,220 C385,240 380,260 365,280 C350,300 320,310 300,330 C285,345 275,360 260,375 C245,390 225,400 210,395 C195,390 185,370 180,350 C175,330 170,310 175,290 C178,270 185,250 180,230 C175,210 168,195 180,180Z" fill="url(#landGrad)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+
+      <!-- Shikoku -->
+      <path d="M195,410 C215,400 245,400 260,410 C270,418 268,430 255,438 C240,445 215,445 200,435 C190,428 185,418 195,410Z" fill="url(#landGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+      <!-- Kyushu -->
+      <path d="M140,400 C160,385 185,388 190,405 C195,420 188,440 175,455 C162,465 145,465 135,455 C125,440 125,415 140,400Z" fill="url(#landGrad)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+      <!-- Rain zone overlay on Honshu -->
+      <path d="M180,180 C200,170 240,165 280,175 C320,185 350,195 370,220 C385,240 380,260 365,280 C350,300 320,310 300,330 C285,345 275,360 260,375 C245,390 225,400 210,395 C195,390 185,370 180,350 C175,330 170,310 175,290 C178,270 185,250 180,230 C175,210 168,195 180,180Z" fill="rgba(196,77,86,0.06)" stroke="none"/>
+      <text x="165" y="445" fill="rgba(255,255,255,0.12)" font-size="9" letter-spacing="2" font-family="Inter,sans-serif">RAIN ZONE</text>
+
+      <!-- Hokkaido clear zone -->
+      <path d="M280,80 C310,60 360,55 380,70 C400,85 395,110 380,130 C365,150 340,155 310,150 C290,147 270,135 265,115 C260,100 265,88 280,80Z" fill="rgba(80,180,170,0.06)" stroke="none"/>
+      <text x="290" y="62" fill="rgba(80,180,170,0.3)" font-size="9" letter-spacing="2" font-family="Inter,sans-serif">NO RAIN</text>
+
+      <!-- Route line: Tokyo → Hakone → Kyoto → Hokkaido (flight) -->
+      <path d="M330,225 C310,260 290,290 245,350" fill="none" stroke="url(#routeLine)" stroke-width="2" stroke-dasharray="6,4" opacity="0.6"/>
+      <path d="M245,350 L330,100" fill="none" stroke="#50b4aa" stroke-width="1.5" stroke-dasharray="3,6" opacity="0.35"/>
+      <text x="295" y="245" fill="rgba(255,255,255,0.15)" font-size="8" font-family="Inter,sans-serif" transform="rotate(-65,295,245)">SHINKANSEN</text>
+      <text x="275" y="215" fill="rgba(80,180,170,0.2)" font-size="8" font-family="Inter,sans-serif" transform="rotate(-60,275,215)">FLIGHT ✈</text>
+
+      <!-- City dots -->
+      <!-- Tokyo -->
+      <circle cx="330" cy="225" r="8" fill="#c44d56" filter="url(#glow)" opacity="0.9"/>
+      <circle cx="330" cy="225" r="3" fill="#fff"/>
+      <text x="345" y="222" fill="#c44d56" font-size="12" font-weight="600" font-family="'Playfair Display',serif">Tokyo</text>
+      <text x="345" y="234" fill="rgba(255,255,255,0.25)" font-size="8" font-family="Inter,sans-serif">4 nights</text>
+
+      <!-- Hakone -->
+      <circle cx="310" cy="265" r="7" fill="#dab982" filter="url(#glow)" opacity="0.9"/>
+      <circle cx="310" cy="265" r="2.5" fill="#fff"/>
+      <text x="250" y="262" fill="#dab982" font-size="12" font-weight="600" font-family="'Playfair Display',serif">Hakone</text>
+      <text x="257" y="274" fill="rgba(255,255,255,0.25)" font-size="8" font-family="Inter,sans-serif">2 nights</text>
+
+      <!-- Kyoto -->
+      <circle cx="245" cy="350" r="8" fill="#a08cc8" filter="url(#glow)" opacity="0.9"/>
+      <circle cx="245" cy="350" r="3" fill="#fff"/>
+      <text x="185" y="347" fill="#a08cc8" font-size="12" font-weight="600" font-family="'Playfair Display',serif">Kyoto</text>
+      <text x="193" y="359" fill="rgba(255,255,255,0.25)" font-size="8" font-family="Inter,sans-serif">5 nights</text>
+
+      <!-- Sapporo / Hokkaido -->
+      <circle cx="330" cy="100" r="8" fill="#50b4aa" filter="url(#glow)" opacity="0.9"/>
+      <circle cx="330" cy="100" r="3" fill="#fff"/>
+      <text x="345" y="97" fill="#50b4aa" font-size="12" font-weight="600" font-family="'Playfair Display',serif">Hokkaido</text>
+      <text x="345" y="109" fill="rgba(255,255,255,0.25)" font-size="8" font-family="Inter,sans-serif">4 nights</text>
+
+      <!-- Rain drops on Honshu -->
+      <g opacity="0.12" fill="#c44d56">
+        <circle cx="210" cy="280" r="1.5"/><circle cx="230" cy="310" r="1.5"/><circle cx="260" cy="290" r="1.5"/>
+        <circle cx="290" cy="240" r="1.5"/><circle cx="320" cy="260" r="1.5"/><circle cx="350" cy="235" r="1.5"/>
+        <circle cx="240" cy="340" r="1.5"/><circle cx="200" cy="350" r="1.5"/><circle cx="270" cy="320" r="1.5"/>
+      </g>
+
+      <!-- Sun rays on Hokkaido -->
+      <g opacity="0.12" stroke="#50b4aa" stroke-width="1">
+        <line x1="330" y1="70" x2="330" y2="58"/><line x1="345" y1="73" x2="352" y2="63"/>
+        <line x1="315" y1="73" x2="308" y2="63"/><line x1="350" y1="85" x2="360" y2="80"/>
+        <line x1="310" y1="85" x2="300" y2="80"/>
+      </g>
+    </svg>
+
+    <!-- Stop details -->
+    <div class="route-stops">
+      <div class="route-stop">
+        <div class="route-dot red">1</div>
+        <div class="route-info">
+          <h4>Tokyo</h4>
+          <div class="nights">4 Nights · Jun 15–18</div>
+          <p>Neon streets, ancient shrines, anime districts, and the best food on earth. Your first taste of Japan — electric and overwhelming in the best way.</p>
+          <div class="route-transport">🚅 Shinkansen to Hakone</div>
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-dot gold">2</div>
+        <div class="route-info">
+          <h4>Hakone</h4>
+          <div class="nights">2 Nights · Jun 19–20</div>
+          <p>Hot springs, misty mountains, and Mt. Fuji on a clear day. A traditional ryokan stay with kaiseki dinner — the Japan you imagined.</p>
+          <div class="route-transport">🚅 Shinkansen to Kyoto</div>
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-dot purple">3</div>
+        <div class="route-info">
+          <h4>Kyoto &amp; Osaka</h4>
+          <div class="nights">5 Nights · Jun 21–25</div>
+          <p>Temples, geisha districts, bamboo groves, and peak hydrangea season. Day-trip to Nara and Osaka for street food and energy.</p>
+          <div class="route-transport">✈ Flight to Sapporo</div>
+        </div>
+      </div>
+      <div class="route-stop">
+        <div class="route-dot teal">4</div>
+        <div class="route-info">
+          <h4>Hokkaido</h4>
+          <div class="nights">4 Nights · Jun 26–29</div>
+          <p>Clear skies guaranteed. Lavender fields, fresh seafood, hot springs, and wide open spaces. The perfect finale — and our rain insurance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ TSUYU — THE RAINY SEASON ═══════════ -->
+<section class="tsuyu">
+  <h3>The Plum Rain (梅雨)</h3>
+  <p>Mid-June is Japan's <em>tsuyu</em> — the rainy season. It sounds worse than it is. Light drizzle in the morning, sun breaks through by lunch, a 20-minute shower at 3pm, clear by evening. Not monsoon. Not grey misery. Atmospheric, intermittent, and strangely beautiful.</p>
+  <p>You trade guaranteed sunshine for something rarer: a Japan with 30–40% fewer tourists, hydrangeas at peak bloom, firefly evenings, and moss gardens glowing neon green.</p>
+</section>
+
+<div class="tsuyu-visual">
+  <!-- Rainy season images -->
+  <div class="tsuyu-imgs">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80" alt="Hydrangeas in Japan" loading="lazy">
+      <div class="cap"><h4>Hydrangeas at Peak Bloom</h4><p>Only during tsuyu — 40+ varieties across temple gardens</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=600&q=80" alt="Misty temple in rain" loading="lazy">
+      <div class="cap"><h4>Rain-Veiled Temples</h4><p>Mist turns every shrine into a watercolour</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&q=80" alt="Bamboo grove Kyoto" loading="lazy">
+      <div class="cap"><h4>Arashiyama After Rain</h4><p>The bamboo glows — green amplified by a thousand droplets</p></div>
+    </div>
+  </div>
+
+  <!-- Visual rain comparison: Honshu vs Hokkaido -->
+  <div class="rain-compare">
+    <div class="rain-side rainy">
+      <div class="rain-drops">🌧</div>
+      <div class="region" style="color:#c44d56">Days 1–11 · Honshu</div>
+      <h4>Tokyo · Hakone · Kyoto</h4>
+      <p>Intermittent rain — 2–3 hours per day on average. Mornings often clear, showers mid-afternoon, evenings usually dry. Pack a compact umbrella, embrace the mist.</p>
+      <div class="rain-bar high"></div>
+      <div class="rain-bar-label">~65% chance of rain on any given day</div>
+    </div>
+    <div class="rain-side sunny">
+      <div class="sun-icon">☀️</div>
+      <div class="region" style="color:#50b4aa">Days 12–15 · Hokkaido</div>
+      <h4>Sapporo · Furano · Otaru</h4>
+      <p>Hokkaido skips tsuyu entirely. Clear skies, 21°C, low humidity. Lavender fields beginning to bloom, snow-capped mountains in the distance. Our insurance policy — cashed in.</p>
+      <div class="rain-bar low"></div>
+      <div class="rain-bar-label">~15% chance of rain — essentially summer</div>
+    </div>
+  </div>
+</div>
+
+<div class="weather">
+  <div class="weather-item"><div class="temp red">26°</div><div class="label">Tokyo</div></div>
+  <div class="weather-item"><div class="temp red">24°</div><div class="label">Hakone</div></div>
+  <div class="weather-item"><div class="temp red">28°</div><div class="label">Kyoto</div></div>
+  <div class="weather-item"><div class="temp teal">21°</div><div class="label">Hokkaido</div></div>
+  <div class="weather-item"><div class="temp" style="color:rgba(255,255,255,0.3)">10–12</div><div class="label">Rain Days / 15</div></div>
+</div>
+
+<!-- ═══════════════════════════════════ -->
+<!-- CHAPTER 1: TOKYO -->
+<!-- ═══════════════════════════════════ -->
+<section class="chapter">
+  <div class="chapter-num">Chapter One</div>
+  <h2>Tokyo</h2>
+  <div class="dates">June 15–18 · 4 Nights</div>
+</section>
+
+<!-- DAY 1 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge">Day 1 · Jun 15</span>
+    <h3 class="day-location">Welcome to Tokyo</h3>
+  </div>
+  <div class="day-tagline">Land, breathe, wander — your first taste of Japan</div>
+
+  <div class="img-row hero-2">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=1200&q=80" alt="Tokyo Tower at night" loading="lazy">
+      <div class="cap"><h4>Tokyo Tower at Dusk</h4><p>Your first evening — the city reveals itself</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1554797589-7241bb691973?w=800&q=80" alt="Tokyo street neon" loading="lazy">
+      <div class="cap"><h4>Shinjuku After Dark</h4><p>Neon-soaked streets, even brighter in the rain</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who">Everyone</div>
+      <h4>Settle Into Shinjuku</h4>
+      <p>Check in, drop bags, evening walk through <span class="highlight">neon-lit streets</span>. The convenience store first-meal ritual — onigiri, matcha, and vending machine surprises. Welcome to Japan.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who">Active Group</div>
+      <h4>Shibuya at Sunset</h4>
+      <p>The world's busiest crossing at dusk. <span class="highlight">Shibuya Sky observation deck</span> for panoramic city views. Dinner at a local izakaya — point at the menu, trust the chef.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who">Jet-Lagged Option</div>
+      <h4>Neighbourhood Wander</h4>
+      <p>If the flight hits hard: gentle walk around the hotel area. Find the nearest <span class="highlight">ramen shop</span>. Konbini snacks. Early sleep. Tokyo will wait.</p>
+    </div>
+  </div>
+  <div class="vibe">First night energy</div>
+</section>
+
+<!-- DAY 2 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge purple">Day 2 · Jun 16</span>
+    <h3 class="day-location">Tokyo Electric</h3>
+  </div>
+  <div class="day-tagline">Neon, anime, gaming — the city at full volume</div>
+
+  <div class="img-row trio">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?w=800&q=80" alt="Shibuya crossing" loading="lazy">
+      <div class="cap"><h4>Shibuya Crossing</h4></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=80" alt="Akihabara neon" loading="lazy">
+      <div class="cap"><h4>Akihabara</h4><p>Multi-story arcades, anime stores</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1573455494060-c5595004fb6c?w=800&q=80" alt="Harajuku street" loading="lazy">
+      <div class="cap"><h4>Harajuku</h4><p>Street fashion & Meiji Shrine</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who purple">Pop Culture</div>
+      <h4>Akihabara Deep Dive</h4>
+      <p>Multi-story arcades & game centres. <span class="highlight">Anime flagship stores</span> (Gundam, Pokémon, etc.). Themed cafes — maid cafes, character cafes. Capsule toy machines on every corner.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who purple">Everyone</div>
+      <h4>Harajuku & Meiji Shrine</h4>
+      <p>Harajuku's Takeshita Street for street fashion & culture. <span class="highlight">Meiji Shrine</span> — a forest in the middle of Tokyo. Cat Street boutiques. Crepe stands.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who purple">Solo Explorer</div>
+      <h4>Wanderer's Tokyo</h4>
+      <p>Get lost in <span class="highlight">Shimokitazawa</span> — vintage shops, indie coffee, vinyl records. Or Yanaka — old Tokyo, temple cats, zero tourists. The subway goes everywhere.</p>
+    </div>
+  </div>
+  <div class="vibe">Sensory overload (the good kind)</div>
+</section>
+
+<!-- DAY 3 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge">Day 3 · Jun 17</span>
+    <h3 class="day-location">Tokyo Soul</h3>
+  </div>
+  <div class="day-tagline">Ancient temples, digital art, the city's quieter side</div>
+
+  <div class="img-row hero-2r">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1549490349-8643362247b5?w=800&q=80" alt="TeamLab art" loading="lazy">
+      <div class="cap"><h4>TeamLab Planets</h4><p>Walk through immersive digital art</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1583086762675-2ef90b47c4ac?w=1200&q=80" alt="Sensoji temple Tokyo" loading="lazy">
+      <div class="cap"><h4>Senso-ji, Asakusa</h4><p>Tokyo's oldest temple — 628 AD</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who">Everyone</div>
+      <h4>Senso-ji & Asakusa</h4>
+      <p>Tokyo's oldest temple (628 AD). <span class="highlight">Nakamise shopping street</span> — traditional snacks, souvenirs. Sumida River walk with Tokyo Skytree views.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who">Must-Do</div>
+      <h4>TeamLab Planets</h4>
+      <p>Walk barefoot through <span class="highlight">immersive digital art installations</span>. Water rooms, flower universes, mirror infinity. Book ahead — sells out fast.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who">Foodies</div>
+      <h4>Tsukiji & Ginza</h4>
+      <p><span class="highlight">Tsukiji outer market</span> food tour — fresh tamagoyaki, mochi, matcha everything. Evening stroll through Ginza's upscale district.</p>
+    </div>
+  </div>
+  <div class="vibe">Old meets new</div>
+</section>
+
+<!-- DAY 4 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge purple">Day 4 · Jun 18</span>
+    <h3 class="day-location">Kamakura & Hydrangeas</h3>
+  </div>
+  <div class="day-tagline">The Great Buddha, ocean views, and 2,500 hydrangea plants in peak bloom</div>
+
+  <div class="img-row trio">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1560717801-d4a4be84cd02?w=800&q=80" alt="Hydrangeas Japan" loading="lazy">
+      <div class="cap"><h4>Peak Hydrangea Season</h4><p>Only in June — 40+ varieties at Hasedera</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1610375228550-d5cabc1aee57?w=800&q=80" alt="Kamakura Great Buddha" loading="lazy">
+      <div class="cap"><h4>Great Buddha</h4><p>13m bronze, since 1252</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1570459027562-4a916cc6113f?w=800&q=80" alt="Kamakura temple" loading="lazy">
+      <div class="cap"><h4>Meigetsu-in Temple</h4><p>The "Hydrangea Temple"</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who purple">Everyone</div>
+      <h4>Hasedera Temple</h4>
+      <p><span class="highlight">2,500 hydrangea plants</span> in 40+ varieties cascading down a hillside. Ocean views from the hilltop garden. This is a June-only experience.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who purple">Everyone</div>
+      <h4>The Great Buddha</h4>
+      <p>13-metre bronze Buddha, standing since 1252. Walk the approach through <span class="highlight">cedar forest</span>. You can go inside the statue for ¥50.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who purple">Photography</div>
+      <h4>Meigetsu-in Temple</h4>
+      <p>The "Hydrangea Temple" — a sea of deep blue flowers lining every path. The <span class="highlight">famous circular window</span> framing the garden behind. Instagram gold.</p>
+    </div>
+  </div>
+  <div class="vibe">Only possible in June</div>
+</section>
+
+<!-- ═══════════════════════════════════ -->
+<!-- CHAPTER 2: HAKONE -->
+<!-- ═══════════════════════════════════ -->
+<section class="transition">
+  <img src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=1920&q=80" alt="Mount Fuji and lake" loading="lazy">
+  <div class="content">
+    <h3>Chapter Two: Hakone</h3>
+    <p>Mountains, mist, hot springs. The pace changes here.</p>
+  </div>
+</section>
+
+<!-- DAY 5 -->
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge gold">Day 5 · Jun 19</span>
+    <h3 class="day-location">Hakone — First Ryokan</h3>
+  </div>
+  <div class="day-tagline">Leave Tokyo behind. Mountains, mist, and your first traditional Japanese inn</div>
+
+  <div class="img-row hero-2">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1553621042-f6e147245754?w=1200&q=80" alt="Traditional ryokan room" loading="lazy">
+      <div class="cap"><h4>Your Ryokan Room</h4><p>Tatami floors, futons, sliding doors, silence</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80" alt="Japanese onsen" loading="lazy">
+      <div class="cap"><h4>Onsen Evening</h4><p>Hot spring bath, mist rising, mountain air</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who gold">Everyone</div>
+      <h4>Romance Car to Hakone</h4>
+      <p>Scenic train from Shinjuku (85 min). Watch the city give way to mountains. <span class="highlight">Luggage forwarded by Takkyubin</span> — travel light.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who gold">Art Lovers</div>
+      <h4>Hakone Open Air Museum</h4>
+      <p>Outdoor sculpture park in the hills. <span class="highlight">Picasso pavilion</span>, interactive exhibits. Great even — especially — in light rain. The mist adds drama.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who gold">The Experience</div>
+      <h4>Ryokan Evening</h4>
+      <p>Change into yukata (cotton robe). <span class="highlight">Multi-course kaiseki dinner</span> — seasonal, exquisite. Soak in a private onsen while mist rolls through the valley.</p>
+    </div>
+  </div>
+  <div class="vibe">Pace shift — slow down</div>
+</section>
+
+<!-- DAY 6 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge gold">Day 6 · Jun 20</span>
+    <h3 class="day-location">Hakone Loop</h3>
+  </div>
+  <div class="day-tagline">Cable cars through volcanic valleys, pirate ships on a crater lake</div>
+
+  <div class="img-row duo">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1570459027562-4a916cc6113f?w=800&q=80" alt="Hakone ropeway" loading="lazy">
+      <div class="cap"><h4>Owakudani Valley</h4><p>Active volcanic zone — steam and sulphur</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1490806843957-31f4c9a91c65?w=800&q=80" alt="Lake Ashi" loading="lazy">
+      <div class="cap"><h4>Lake Ashi</h4><p>Pirate ship cruise — Fuji appears if you're lucky</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who gold">Everyone</div>
+      <h4>The Full Hakone Loop</h4>
+      <p><span class="highlight">Cable car</span> over Owakudani volcanic valley. Ropeway with sulphur vents below. <span class="highlight">Pirate ship</span> across Lake Ashi. A full-day circuit.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who gold">Adventure</div>
+      <h4>Owakudani Valley</h4>
+      <p>Active volcanic zone — steam vents, sulphur smell, otherworldly landscape. <span class="highlight">Black eggs</span> boiled in sulphur springs. "Eat one, add 7 years to your life."</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who gold">Scenic</div>
+      <h4>Lake Ashi</h4>
+      <p>If Fuji appears through the clouds — the iconic view. Misty lake is atmospheric regardless. <span class="highlight">Shrine gates at the water's edge</span>.</p>
+    </div>
+  </div>
+  <div class="vibe">Mist makes it more dramatic</div>
+</section>
+
+<!-- ═══════════════════════════════════ -->
+<!-- CHAPTER 3: KYOTO -->
+<!-- ═══════════════════════════════════ -->
+<section class="transition">
+  <img src="https://images.unsplash.com/photo-1493997181344-712f2f19d87a?w=1920&q=80" alt="Kyoto traditional street" loading="lazy">
+  <div class="content">
+    <h3>Chapter Three: Kyoto</h3>
+    <p>The cultural heart of Japan. Temples, bamboo, geisha districts, and the best vegetarian food in the country.</p>
+  </div>
+</section>
+
+<!-- DAY 7 -->
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge">Day 7 · Jun 21</span>
+    <h3 class="day-location">Shinkansen to Kyoto</h3>
+  </div>
+  <div class="day-tagline">The bullet train — 300 km/h through the Japanese countryside</div>
+
+  <div class="img-row hero-2r">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1570710891163-6d3b5c47248b?w=800&q=80" alt="Shinkansen bullet train" loading="lazy">
+      <div class="cap"><h4>Shinkansen</h4><p>Hakone → Kyoto in 2.5 hours</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1493997181344-712f2f19d87a?w=1200&q=80" alt="Kyoto evening street" loading="lazy">
+      <div class="cap"><h4>Gion at Evening</h4><p>Lantern-lit streets, geisha district</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who">Everyone</div>
+      <h4>Shinkansen Experience</h4>
+      <p>Hakone → Odawara → Kyoto (2.5 hrs). Watch for <span class="highlight">Mt. Fuji on the right side</span>. Ekiben (station bento box) for lunch on the train.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who">Quiet Escape</div>
+      <h4>Kamo River Sunset</h4>
+      <p>Walk the river at golden hour. <span class="highlight">Pontochō alley</span> — a narrow lane of lantern-lit restaurants overhanging the water. Pure magic.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who">Culture</div>
+      <h4>Evening in Gion</h4>
+      <p>Kyoto's famous <span class="highlight">geisha district</span>. Spot maiko in traditional dress. Old wooden machiya houses. The most atmospheric neighbourhood in Japan.</p>
+    </div>
+  </div>
+  <div class="vibe">The journey is the experience</div>
+</section>
+
+<!-- DAY 8 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge">Day 8 · Jun 22</span>
+    <h3 class="day-location">Kyoto — The Temples</h3>
+  </div>
+  <div class="day-tagline">10,000 vermilion gates, golden pavilions, and a tea ceremony in Gion</div>
+
+  <div class="img-row hero-2">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1478436127897-769e1b3f0f36?w=1200&q=80" alt="Fushimi Inari gates" loading="lazy">
+      <div class="cap"><h4>Fushimi Inari</h4><p>10,000 vermilion torii gates — go at 6am for empty trails</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1601823984263-b87b59798b70?w=800&q=80" alt="Kinkakuji Golden Pavilion" loading="lazy">
+      <div class="cap"><h4>Kinkaku-ji</h4><p>The Golden Pavilion — perfect reflection</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who">Must-Do</div>
+      <h4>Fushimi Inari (6am Start)</h4>
+      <p><span class="highlight">10,000 torii gates</span> winding up a mountain. Go early — almost empty in June off-season. Hike as far as you want (30 min to 2 hours).</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who">Culture</div>
+      <h4>Kinkaku-ji & Ryoan-ji</h4>
+      <p>The <span class="highlight">Golden Pavilion</span> reflecting in its mirror pond. Ryoan-ji's zen rock garden — 15 stones, infinite contemplation. Shojin ryori vegetarian lunch nearby.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who">Slow & Mindful</div>
+      <h4>Tea Ceremony</h4>
+      <p>Traditional <span class="highlight">matcha preparation</span> in a Gion teahouse. Kimono-clad host explains each movement. The art of slowness. Book ahead.</p>
+    </div>
+  </div>
+  <div class="vibe">Ancient Kyoto reveals itself</div>
+</section>
+
+<!-- DAY 9 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge green">Day 9 · Jun 23</span>
+    <h3 class="day-location">Kyoto — Green & Quiet</h3>
+  </div>
+  <div class="day-tagline">Bamboo forests, moss temples, and the lushest green you've ever seen</div>
+
+  <div class="img-row hero-2r">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=800&q=80" alt="Kyoto temple in rain" loading="lazy">
+      <div class="cap"><h4>Moss Temple</h4><p>Rain turns moss neon-green</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=1200&q=80" alt="Arashiyama bamboo" loading="lazy">
+      <div class="cap"><h4>Arashiyama Bamboo Grove</h4><p>Towering green cathedral — go at 7am</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who green">Everyone</div>
+      <h4>Arashiyama</h4>
+      <p><span class="highlight">Bamboo grove</span> (go at 7am for empty paths). Monkey park — hilltop views over Kyoto. Tenryu-ji temple garden — UNESCO World Heritage.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who green">Rain-Day Magic</div>
+      <h4>Moss Temples</h4>
+      <p><span class="highlight">Gio-ji</span> — a carpet of vivid green moss, almost neon in the rain. Adashino Nenbutsu-ji — thousands of stone Buddhist statues in a mossy clearing.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who green">Foodies</div>
+      <h4>Nishiki Market</h4>
+      <p>"Kyoto's kitchen" — <span class="highlight">5 blocks of food stalls</span>. Matcha everything, pickles, mochi, grilled skewers. The most vegetarian-friendly street food in Japan.</p>
+    </div>
+  </div>
+  <div class="vibe">Rain turns everything to emerald</div>
+</section>
+
+<!-- DAY 10 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge gold">Day 10 · Jun 24</span>
+    <h3 class="day-location">Day Trip — Nara</h3>
+  </div>
+  <div class="day-tagline">Friendly deer that bow, a giant bronze Buddha, and ancient temple grounds</div>
+
+  <div class="img-row trio">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?w=800&q=80" alt="Nara deer" loading="lazy">
+      <div class="cap"><h4>Nara Deer</h4><p>1,200 wild deer that bow for crackers</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1578469645742-46cae010e5d6?w=800&q=80" alt="Todaiji temple Nara" loading="lazy">
+      <div class="cap"><h4>Todai-ji Temple</h4><p>World's largest wooden building</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1576675466969-38eeae4b41f6?w=800&q=80" alt="Nara park path" loading="lazy">
+      <div class="cap"><h4>Nara Park</h4><p>Ancient paths through cedar forest</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who gold">Everyone (Fan Favourite)</div>
+      <h4>Nara Park & Deer</h4>
+      <p><span class="highlight">1,200 wild deer</span> roam freely. They bow when you offer shika senbei (deer crackers, ¥200). Genuinely delightful for all ages.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who gold">Must-Do</div>
+      <h4>Todai-ji Temple</h4>
+      <p>World's <span class="highlight">largest wooden building</span>. 15-metre bronze Buddha inside. Try squeezing through the "enlightenment pillar" hole — fit through and you're blessed.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who gold">Wanderers</div>
+      <h4>Naramachi Walk</h4>
+      <p>Old merchant quarter. Traditional townhouses, craft shops, <span class="highlight">quiet alternative</span> to the busy park area. Matcha ice cream stops along the way.</p>
+    </div>
+  </div>
+  <div class="vibe">The deer bow to you. Really.</div>
+</section>
+
+<!-- DAY 11 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge orange">Day 11 · Jun 25</span>
+    <h3 class="day-location">Day Trip — Osaka</h3>
+  </div>
+  <div class="day-tagline">Japan's street food capital — louder, wilder, and hungrier than Kyoto</div>
+
+  <div class="img-row hero-2">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1590559899731-a382839e5549?w=1200&q=80" alt="Dotonbori Osaka neon" loading="lazy">
+      <div class="cap"><h4>Dotonbori</h4><p>The neon food street — Osaka at full volume</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?w=800&q=80" alt="Osaka Castle" loading="lazy">
+      <div class="cap"><h4>Osaka Castle</h4><p>History meets parkland</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who orange">Foodies</div>
+      <h4>Dotonbori & Namba</h4>
+      <p>The <span class="highlight">neon food street of Japan</span>. Takoyaki (octopus balls), okonomiyaki (savoury pancakes), gyoza. Canal walk past the Glico Running Man sign.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who orange">Culture</div>
+      <h4>Osaka Castle</h4>
+      <p>Impressive castle and park grounds. <span class="highlight">Museum inside</span>, panoramic views from the top floor. Moat gardens beautiful in any weather.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who orange">Night Scene</div>
+      <h4>Shinsekai & Night Out</h4>
+      <p>Retro neighbourhood, local energy. <span class="highlight">Kushikatsu</span> (deep-fried skewers on sticks). Craft beer bars, whisky spots. Osaka's nightlife is legendary.</p>
+    </div>
+  </div>
+  <div class="vibe">Kyoto whispers, Osaka shouts</div>
+</section>
+
+<!-- ═══════════════════════════════════ -->
+<!-- CHAPTER 4: HOKKAIDO -->
+<!-- ═══════════════════════════════════ -->
+<section class="transition">
+  <img src="https://images.unsplash.com/photo-1506377585622-bedcbb027afc?w=1920&q=80" alt="Hokkaido green landscape" loading="lazy">
+  <div class="content">
+    <h3>Chapter Four: Hokkaido</h3>
+    <p>Leave the rain behind. Clear skies, cool air, wide-open landscapes. A different Japan.</p>
+  </div>
+</section>
+
+<!-- DAY 12 -->
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge sky">Day 12 · Jun 26</span>
+    <h3 class="day-location">Fly North — Hokkaido</h3>
+  </div>
+  <div class="day-tagline">Leave the rain behind. Clear skies, cool air, wide-open landscapes</div>
+
+  <div class="img-row duo">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1506377585622-bedcbb027afc?w=800&q=80" alt="Hokkaido green fields" loading="lazy">
+      <div class="cap"><h4>Welcome to Hokkaido</h4><p>21°C, no humidity, no rain</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1565618754154-c8011e5df2a6?w=800&q=80" alt="Sapporo city" loading="lazy">
+      <div class="cap"><h4>Sapporo</h4><p>Hokkaido's capital — ramen, beer, wide boulevards</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who sky">Everyone</div>
+      <h4>Osaka → Sapporo</h4>
+      <p>2-hour flight (Peach / Jetstar Japan). Land in a completely different world. <span class="highlight">Temperature: 21°C, no humidity</span>. Breathe.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who sky">City Explorers</div>
+      <h4>Sapporo City</h4>
+      <p>Odori Park — the city's green spine. <span class="highlight">Sapporo Beer Museum</span> (taste it fresh). Ramen Alley — Hokkaido's famous miso ramen. Night market at Nijo.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who teal">The Promise</div>
+      <h4>The Weather Shift</h4>
+      <p>Hokkaido <span class="highlight">skips the rainy season</span>. Clear skies for the next 4 days. Pack a light jacket for cool evenings. This is our insurance policy, cashed in.</p>
+    </div>
+  </div>
+  <div class="vibe">Exhale. The sun is out.</div>
+</section>
+
+<!-- DAY 13 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge teal">Day 13 · Jun 27</span>
+    <h3 class="day-location">Otaru — Canals & Coast</h3>
+  </div>
+  <div class="day-tagline">A port town with glass workshops, music boxes, and the freshest sushi in Japan</div>
+
+  <div class="img-row trio">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1580137189272-c9379f8864fd?w=800&q=80" alt="Otaru canal" loading="lazy">
+      <div class="cap"><h4>Otaru Canal</h4><p>Historic stone warehouses, gaslight lamps</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800&q=80" alt="Fresh sushi" loading="lazy">
+      <div class="cap"><h4>Sushi Street</h4><p>The freshest in Japan — straight from the sea</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=80" alt="Otaru harbour seafood" loading="lazy">
+      <div class="cap"><h4>Harbour Walk</h4><p>Salt air, fishing boats, Hokkaido milk gelato</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who teal">Everyone</div>
+      <h4>Otaru Canal District</h4>
+      <p>Historic stone warehouses along the canal. <span class="highlight">Glass-blowing workshops</span> and studios. The music box museum is mesmerising. A slower, gentler pace.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who teal">Foodies</div>
+      <h4>Otaru Sushi Street</h4>
+      <p>Sushi here <span class="highlight">rivals Tokyo's best</span>. Uni (sea urchin) at its freshest. Excellent tempura options for the vegetarian. Seafood markets to browse.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who teal">Wanderer</div>
+      <h4>Coastal Walk</h4>
+      <p>Walk along Otaru's harbour. Small fishing boats, sea breeze, salt air. <span class="highlight">Gelato shops with Hokkaido milk cream</span> — the best dairy in Japan.</p>
+    </div>
+  </div>
+  <div class="vibe">Slow, beautiful, salt-aired</div>
+</section>
+
+<!-- DAY 14 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge purple">Day 14 · Jun 28</span>
+    <h3 class="day-location">Furano & Biei</h3>
+  </div>
+  <div class="day-tagline">Rolling hills, early lavender blooms, and patchwork flower fields</div>
+
+  <div class="img-row hero-2">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1499002238440-d264edd596ec?w=1200&q=80" alt="Lavender field" loading="lazy">
+      <div class="cap"><h4>Farm Tomita, Furano</h4><p>Lavender just starting to bloom — early season magic</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80" alt="Hokkaido rolling hills" loading="lazy">
+      <div class="cap"><h4>Biei Patchwork Road</h4><p>Rolling hills of different crop colours</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who purple">Everyone</div>
+      <h4>Farm Tomita</h4>
+      <p>Hokkaido's most famous flower farm. <span class="highlight">Lavender just starting to bloom</span> in late June. Lavender ice cream, lavender soap, lavender everything.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who purple">Photography</div>
+      <h4>Biei Blue Pond</h4>
+      <p>Surreal <span class="highlight">turquoise pond in a birch forest</span>. One of Hokkaido's most photographed spots. The Apple default wallpaper? This is where it's from.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who purple">Road Trip</div>
+      <h4>Patchwork Road Drive</h4>
+      <p>Rolling hills of different crop colours — wheat, lavender, potatoes, sunflowers. <span class="highlight">Hokkaido's agricultural beauty</span>. Rent a car or join a guided tour.</p>
+    </div>
+  </div>
+  <div class="vibe">Japan's other face — wide, open, free</div>
+</section>
+
+<!-- DAY 15 -->
+<div class="day-divider"><hr></div>
+<section class="day">
+  <div class="day-header">
+    <span class="day-badge teal">Day 15 · Jun 29</span>
+    <h3 class="day-location">Adventure Day</h3>
+  </div>
+  <div class="day-tagline">Choose your own finale — mountains, rivers, or city vibes</div>
+
+  <div class="img-row trio">
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80" alt="Mountain hiking" loading="lazy">
+      <div class="cap"><h4>Daisetsuzan Hike</h4><p>National park trails, fresh mountain air</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=800&q=80" alt="Onsen outdoor" loading="lazy">
+      <div class="cap"><h4>Jozankei Onsen</h4><p>Hot springs in a river gorge</p></div>
+    </div>
+    <div class="img-cell">
+      <img src="https://images.unsplash.com/photo-1565618754154-c8011e5df2a6?w=800&q=80" alt="Sapporo shopping" loading="lazy">
+      <div class="cap"><h4>Sapporo Shopping</h4><p>Tanukikoji arcade, souvenir hunting</p></div>
+    </div>
+  </div>
+
+  <div class="activities">
+    <div class="act-card">
+      <div class="act-who teal">Adventure</div>
+      <h4>Rafting & Outdoors</h4>
+      <p><span class="highlight">Sorachi River rafting</span> (half day). Cycling through Hokkaido countryside. Daisetsuzan National Park hike. Your last full day — make it count.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who teal">Shopping / Leisure</div>
+      <h4>Sapporo Round Two</h4>
+      <p>Tanukikoji shopping arcade. <span class="highlight">Shiroi Koibito chocolate factory</span>. Final ramen pilgrimage. Souvenir shopping — Kit Kats in 47 flavours.</p>
+    </div>
+    <div class="act-card">
+      <div class="act-who teal">Relaxation</div>
+      <h4>Jozankei Onsen</h4>
+      <p><span class="highlight">Hot springs in a river gorge</span> (40 min from Sapporo). Forest bathing, outdoor baths, ryokan lunch. The perfect wind-down before departure.</p>
+    </div>
+  </div>
+  <div class="vibe">Your last full day — make it count</div>
+</section>
+
+<!-- ═══════════ WHERE WE STAY ═══════════ -->
+<section class="hotels">
+  <h3>Where We Stay</h3>
+  <div class="hotels-sub">A mix of modern comfort and traditional Japanese hospitality</div>
+
+  <div class="hotel-grid">
+    <!-- Hakone Ryokan -->
+    <div class="hotel-card">
+      <div class="hotel-img">
+        <img src="https://images.unsplash.com/photo-1580237541049-2d715a09486e?w=700&q=80" alt="Traditional Japanese ryokan room" loading="lazy">
+      </div>
+      <div class="hotel-info">
+        <div class="hotel-tag ryokan">Traditional Ryokan</div>
+        <h4>Hakone Ryokan</h4>
+        <div class="hotel-loc">Hakone · 2 Nights · Jun 19–20</div>
+        <p>Tatami floors, futon beds, sliding paper doors — the authentic Japanese inn experience. Includes a multi-course kaiseki dinner and breakfast. Private onsen baths with mountain views.</p>
+        <div class="hotel-highlights">
+          <span>Kaiseki Dinner</span>
+          <span>Private Onsen</span>
+          <span>Mt. Fuji Views</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tokyo Hotel -->
+    <div class="hotel-card">
+      <div class="hotel-img">
+        <img src="https://images.unsplash.com/photo-1590073242678-70ee3fc28e8e?w=700&q=80" alt="Modern Tokyo hotel room" loading="lazy">
+      </div>
+      <div class="hotel-info">
+        <div class="hotel-tag modern">Modern Hotel</div>
+        <h4>Shinjuku Base</h4>
+        <div class="hotel-loc">Tokyo · 4 Nights · Jun 15–18</div>
+        <p>Central Shinjuku location — walking distance to the station, Kabukicho, and the metro. Clean, compact, and perfectly positioned for exploring every corner of Tokyo.</p>
+        <div class="hotel-highlights">
+          <span>Central Location</span>
+          <span>Station Access</span>
+          <span>24hr Convenience</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kyoto Machiya / Ryokan -->
+    <div class="hotel-card">
+      <div class="hotel-img">
+        <img src="https://images.unsplash.com/photo-1578469550956-0e16b69c6a3d?w=700&q=80" alt="Kyoto traditional machiya townhouse" loading="lazy">
+      </div>
+      <div class="hotel-info">
+        <div class="hotel-tag traditional">Traditional Machiya</div>
+        <h4>Kyoto Townhouse</h4>
+        <div class="hotel-loc">Kyoto · 5 Nights · Jun 21–25</div>
+        <p>A converted wooden townhouse in a quiet Kyoto neighbourhood. Wooden beams, inner garden courtyard, and a mix of traditional and modern touches. Walk to temples and the Gion district.</p>
+        <div class="hotel-highlights">
+          <span>Garden Courtyard</span>
+          <span>Traditional Wood</span>
+          <span>Near Gion</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hokkaido Hotel -->
+    <div class="hotel-card">
+      <div class="hotel-img">
+        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=700&q=80" alt="Hokkaido hotel with nature views" loading="lazy">
+      </div>
+      <div class="hotel-info">
+        <div class="hotel-tag modern">Resort Hotel</div>
+        <h4>Sapporo / Furano Stay</h4>
+        <div class="hotel-loc">Hokkaido · 4 Nights · Jun 26–29</div>
+        <p>Split between city Sapporo and the Furano countryside. Wide rooms, big windows, mountain views. A complete change of pace — open skies after the intimacy of Kyoto's alleys.</p>
+        <div class="hotel-highlights">
+          <span>Mountain Views</span>
+          <span>Lavender Fields</span>
+          <span>Fresh Seafood</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ryokan Experience Detail -->
+    <div class="hotel-card" style="grid-column:1/-1">
+      <div class="hotel-img" style="height:320px">
+        <img src="https://images.unsplash.com/photo-1553653924-39b70295f8da?w=1400&q=80" alt="Kaiseki dinner traditional Japanese" loading="lazy">
+      </div>
+      <div class="hotel-info">
+        <div class="hotel-tag ryokan">The Ryokan Experience</div>
+        <h4>What to Expect at a Traditional Inn</h4>
+        <div class="hotel-loc">Hakone + optional Kyoto ryokan dinner</div>
+        <p>Arrive, change into a yukata (cotton robe). Soak in the onsen — outdoor baths surrounded by forest and steam. Dinner is served in your room or a private dining area: a multi-course kaiseki meal with seasonal ingredients, each dish a small work of art. Sleep on futons laid out on tatami mats. Breakfast is equally elaborate — grilled fish, miso, pickles, rice, tamagoyaki. This is not just a hotel stay. It's the single most "Japan" experience on the trip.</p>
+        <div class="hotel-highlights">
+          <span>Yukata Robes</span>
+          <span>Multi-Course Kaiseki</span>
+          <span>Outdoor Onsen</span>
+          <span>Futon on Tatami</span>
+          <span>Seasonal Ingredients</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CLOSING ═══════════ -->
+<section class="closing">
+  <h2>The rain doesn't stop Japan.<br><em>It reveals it.</em></h2>
+  <div class="points">
+    Fewer crowds. Vivid hydrangeas. Firefly evenings.<br>
+    Misty temples. Steaming onsen. Lush green everywhere.<br>
+    And when we want sun — we fly north to Hokkaido.
+  </div>
+  <div class="cta">Let's go.</div>
+  <div class="meta">June 15–30, 2026 · 6 Travellers · 15 Nights<br>~₹2.6–2.75 lakh per person (all-in)</div>
+</section>
+
+</body>
+</html>
