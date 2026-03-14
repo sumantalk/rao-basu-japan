@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Japan — In Spite of the Rain | June 15–30, 2026</title>
+<title>Rao & Basu in Japan | June 15–30, 2026</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap');
 
@@ -15,14 +15,17 @@ a{color:inherit;text-decoration:none}
 /* ── Hero ── */
 .hero{position:relative;height:100vh;min-height:700px;overflow:hidden;display:flex;align-items:center;justify-content:center}
 .hero-bg{position:absolute;inset:0}
-.hero-bg img{filter:brightness(0.35)}
-.hero-content{position:relative;z-index:2;text-align:center;padding:0 20px}
-.hero-label{font-size:11px;letter-spacing:5px;text-transform:uppercase;color:rgba(255,255,255,0.35);margin-bottom:30px}
-.hero h1{font-family:'Playfair Display',serif;font-size:clamp(50px,8vw,100px);font-weight:700;line-height:1.1;color:#fff}
+.hero-bg img{filter:brightness(0.2)}
+.hero-bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(10,12,20,0.3) 0%,rgba(10,12,20,0.75) 100%)}
+.hero-content{position:relative;z-index:2;text-align:center;padding:40px 24px;max-width:900px;background:rgba(10,12,20,0.45);border:1px solid rgba(255,255,255,0.06);border-radius:20px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.hero-label{font-size:13px;letter-spacing:5px;text-transform:uppercase;color:rgba(255,255,255,0.7);margin-bottom:20px;font-weight:500}
+.hero-date{display:inline-block;background:rgba(196,77,86,0.2);border:1px solid rgba(196,77,86,0.4);padding:8px 24px;border-radius:30px;font-size:15px;font-weight:600;letter-spacing:2px;color:#e8b4b8;margin-bottom:28px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(44px,7vw,88px);font-weight:700;line-height:1.1;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,0.5)}
 .hero h1 em{font-style:italic;color:#e8b4b8}
-.hero .sub{font-family:'Playfair Display',serif;font-size:clamp(18px,2.5vw,28px);color:rgba(255,255,255,0.5);margin-top:16px;font-weight:300}
-.hero .route{margin-top:40px;display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
-.hero .route span{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.12);padding:8px 20px;border-radius:30px;font-size:13px;color:rgba(255,255,255,0.5);letter-spacing:1px}
+.hero .sub{font-family:'Playfair Display',serif;font-size:clamp(16px,2.2vw,24px);color:rgba(255,255,255,0.7);margin-top:14px;font-weight:300;text-shadow:0 1px 10px rgba(0,0,0,0.4)}
+.hero .details{margin-top:24px;font-size:13px;color:rgba(255,255,255,0.5);letter-spacing:1px;line-height:2}
+.hero .route{margin-top:28px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.hero .route span{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.18);padding:8px 20px;border-radius:30px;font-size:13px;color:rgba(255,255,255,0.7);letter-spacing:1px;font-weight:400}
 .scroll-hint{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,0.25);font-size:12px;letter-spacing:3px;text-transform:uppercase;animation:pulse 2s infinite}
 @keyframes pulse{0%,100%{opacity:0.25}50%{opacity:0.6}}
 
@@ -190,14 +193,15 @@ a{color:inherit;text-decoration:none}
 <section class="hero">
   <div class="hero-bg"><img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=1920&q=80" alt="Tokyo night"></div>
   <div class="hero-content">
-    <div class="hero-label">June 15 – 30, 2026 · 6 Travellers · 15 Nights</div>
-    <h1>Japan<br><em>In Spite of the Rain</em></h1>
-    <div class="sub">A journey through rainy-season Japan — quieter, greener, and more magical than you'd expect</div>
+    <div class="hero-date">June 15 – 30, 2026</div>
+    <h1>Rao &amp; Basu<br><em>in Japan</em></h1>
+    <div class="sub">In spite of the rain — quieter, greener, and more magical than you'd expect</div>
+    <div class="details">6 Travellers · 15 Nights · 4 Cities · Mumbai &amp; Bangalore → Tokyo</div>
     <div class="route">
-      <span>Tokyo · 4 nights</span>
-      <span>Hakone · 2 nights</span>
-      <span>Kyoto · 5 nights</span>
-      <span>Hokkaido · 4 nights</span>
+      <span>Tokyo · 4N</span>
+      <span>Hakone · 2N</span>
+      <span>Kyoto · 5N</span>
+      <span>Hokkaido · 4N</span>
     </div>
   </div>
   <div class="scroll-hint">Scroll to explore ↓</div>
